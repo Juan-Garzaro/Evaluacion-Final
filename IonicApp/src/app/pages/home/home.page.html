@@ -1,0 +1,40 @@
+<ion-content fullscreen class="home-content">
+
+  <div class="center-wrapper">
+    <div class="home-box">
+
+      <div class="logo-container">
+        <img src="assets/logo.png" alt="Logo" class="logo" />
+      </div>
+
+      <!-- Título -->
+      <h1 class="home-title">
+        Bienvenido
+      </h1>
+
+      <!-- Botón Ir al Perfil -->
+      <ion-button 
+        expand="block" 
+        color="primary"
+        shape="round"
+        class="btn-home"
+        (click)="goToProfile()">
+        Ir al Perfil
+      </ion-button>
+
+      <!-- Botón Cerrar sesión -->
+      <ion-button 
+  expand="block"
+  color="primary"
+  shape="round"
+  class="btn-home"
+  (click)="logout()">
+  Cerrar sesión
+</ion-button>
+
+
+    </div>
+  </div>
+
+  <router-outlet></router-outlet>
+</ion-content>
